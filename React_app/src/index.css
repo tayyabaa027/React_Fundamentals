@@ -1,0 +1,195 @@
+* {
+  margin: 0%;
+  padding: 0%;
+
+}
+
+.card {
+  margin-top: 16px;
+  width: 250px;
+  height: auto;
+  background-color: rgb(9, 72, 52);
+  padding: 20px;
+  border: 1px solid rgb(230, 223, 223);
+  border-radius: 20px;
+  color: aliceblue;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  margin: 10px 0;
+}
+
+.card p {
+  margin-bottom: 15px;
+}
+
+.card button {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid white;
+  border-radius: 8px;
+  background: #efeff0;
+  color: rgb(28, 70, 28);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: rgb(9, 72, 52);
+  color: white;
+}
+
+.parent {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+
+}
+
+body {
+  background-color: rgb(9, 72, 52);
+}
+
+#nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 60px;
+  background-color: olive;
+  height: 30px;
+
+}
+
+#nav a {
+  color: aliceblue;
+}
+
+.JOBs {
+
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.jobparent {
+  margin-top: 25px;
+  width: 300px;
+  height: 400px;
+  background: #fff;
+  border-radius: 25px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.header {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header div img {
+
+  object-fit: cover;
+  padding: 5px;
+  width: 40px;
+  height: 40px;
+
+}
+
+.header div {
+  padding: 5px;
+  border: 1px solid green;
+  border-radius: 50%;
+  width: auto;
+  height: auto;
+}
+
+.save-btn {
+  padding: 8px 15px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.company {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.company h3 {
+  padding-left: 2px;
+  font-weight: bolder;
+  font-size: x-large;
+
+}
+
+.main {
+  height: 250px;
+  display: flex;
+
+  align-items: center;
+}
+
+.company span {
+  color: gray;
+  font-size: 13px;
+}
+
+.main h2 {
+
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.buttonsdisplay {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.buttonsdisplay button {
+  padding: 8px 14px;
+  border: none;
+  background: rgb(228, 227, 227);
+  border-radius: 8px;
+}
+
+.footer {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}
+
+.apply-btn {
+  background: rgb(9, 72, 52);
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+}
