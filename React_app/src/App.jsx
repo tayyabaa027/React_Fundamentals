@@ -1,7 +1,7 @@
 import React from 'react'
 import Jobcards from './components/jobcards'
-
 const App = () => {
+  //---------------------------------LEARNING PROPS-------------------------------------
   const jobs = [
     {
       id: 1,
@@ -125,6 +125,8 @@ const App = () => {
     }
   ];
   return (
+    <>
+    <h1>HOW PROPS WORK</h1>
     <div className="JOBs">
       {jobs.map(function (el, idx) {
 
@@ -136,6 +138,7 @@ const App = () => {
       })}
       
     </div>
+    </>
   )
 
 }

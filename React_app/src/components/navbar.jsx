@@ -1,5 +1,5 @@
 import React from 'react'
-
+//------------------------------HOW COMPONENTS WORK--------------------------------------------
 function Navbar() {
     return (
         <div id="nav">

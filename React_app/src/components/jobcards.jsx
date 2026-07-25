@@ -2,6 +2,7 @@
 import React from 'react'
 
 const Jobcards = (props) => {
+    //-----------------------------------HOW PROPS WORK--------------------------------------------
     return (
         <div className="jobparent">
 
