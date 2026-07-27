@@ -3,6 +3,10 @@ import React from 'react'
 
 const Jobcards = (props) => {
     //-----------------------------------HOW PROPS WORK--------------------------------------------
+    const btnclick=()=>{
+console.log("second button click")
+    }
+    
     return (
         <div className="jobparent">
 
@@ -23,8 +27,10 @@ const Jobcards = (props) => {
                     <h2>{props.title}</h2>
 
                     <div className="buttonsdisplay">
-                        <button>{props.type1}</button>
-                        <button>{props.type2}</button>
+                        <button onClick={(e)=>{
+                            console.log(`button click ${e.type}`)
+                        }}>{props.type1}</button>
+                        <button onDoubleClick={btnclick}>{props.type2}</button>
                     </div>
                 </div>
             </div>
