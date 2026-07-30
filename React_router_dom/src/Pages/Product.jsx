@@ -1,14 +1,18 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+import { Link, Outlet } from 'react-router-dom'
 
 const Product = () => {
   return (
     <div>
-        <div>
-            <Link >Men</Link>
-            <Link>Women</Link>
+    
+        <div className='nav1'>
+            <Link className='items' to="men">Men</Link>
+            <Link className='items ' to="women">Women</Link>
         </div>
-        <h1>Product</h1></div>
+     
+        
+           <Outlet/></div>
+
   )
 }
 

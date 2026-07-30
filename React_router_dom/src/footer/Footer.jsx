@@ -2,7 +2,7 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div className='parent'>Footer</div>
+    <div className='footer'><p>© 2026 MyStore. All Rights Reserved</p></div>
   )
 }
 
