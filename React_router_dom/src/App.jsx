@@ -9,10 +9,13 @@ import Notfound from './Pages/Notfound'
 import Product from './Pages/Product'
 import Men from './Pages/Men'
 import Women from './Pages/Women'
+import Kids from './Pages/Kids'
 
 const App = () => {
+  
   return (
 <div className='web'> 
+
     <Navbar/> 
     <div className='main'> 
     <Routes>
@@ -22,6 +25,7 @@ const App = () => {
       <Route path='/Products'element={<Product/>}>
          <Route path='men' element={<Men/>}></Route>
          <Route path='women' element={<Women/>}></Route>
+         <Route path='kids' element={<Kids/>}></Route>
       </Route>
       <Route path='*' element={<Notfound/>}></Route>
     </Routes>

@@ -8,6 +8,7 @@ const Product = () => {
         <div className='nav1'>
             <Link className='items' to="men">Men</Link>
             <Link className='items ' to="/Products/women">Women</Link>
+            <Link className='items ' to="kids">Kids</Link>
         </div>
      
         
