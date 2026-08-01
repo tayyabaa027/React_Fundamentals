@@ -70,7 +70,7 @@ Nested routing lets one route render child routes inside it using the `Outlet` c
 
 ### 🔹 Dynamic Routing
 
-Dynamic routing uses URL parameters (e.g., `/product/:id`) to display different content with the same component.
+Dynamic routin uses URL parameters (e.g., `/product/:id`) to display different content with the same component.
 
 ### 🔹 Context API
 
