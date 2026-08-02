@@ -62,7 +62,7 @@ React can fetch data from external APIs using `fetch` or `axios` and display dyn
 
 ### 🔹 React Router DOM
 
-React Router enables client-side routing, allowing navigation between multiple pages without reloading the browser
+React Router enables client-side routing, allowing navigation between multiple pages without reloading the browserg
 
 ### 🔹 Nested Routing
 
