@@ -54,7 +54,7 @@ Controlled components connect form inputs with React state, keeping the UI and a
 
 ### 🔹 LocalStorage
 
-LocalStorage allows data to persist in the browser, enabling applications to save user information even after refreshing the page
+LocalStorage allows data to persist in the browser, enabling applications to save user information even after refreshing the page.
 
 ### 🔹 API Integration
 
