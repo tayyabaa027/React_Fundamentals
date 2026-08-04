@@ -46,7 +46,7 @@ Hooks are special React functions that let functional components use state and l
 
 ### 🔹 useEffect
 
-`useEffect` is used to perform side effects such as fetching API data, setting timers, or updating the DOM after rendering.
+`useEffect` is used to perform side effects such as fetching API data, setting timers, or updating the DOM after rendering
 
 ### 🔹 Forms & Two-Way Data Binding
 
