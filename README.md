@@ -38,7 +38,7 @@ Conditional rendering allows components to display different UI based on conditi
 
 ### 🔹 Lists & Keys
 
-React uses the `map()` method to render lists of data. Keys uniquely identify list items, helping React efficiently update the UI
+React uses the `map()` method to render lists of data. Keys uniquely identify list items, helping React efficiently update the UI.
 
 ### 🔹 Hooks
 
