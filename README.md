@@ -42,7 +42,7 @@ React uses the `map()` method to render lists of data. Keys uniquely identify li
 
 ### 🔹 Hooks
 
-Hooks are special React functions that let functional components use state and lifecycle features without writing class components.
+Hooks are special React functions that let functional components use state and lifecycle features without writing class components
 
 ### 🔹 useEffect
 
